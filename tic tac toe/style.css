@@ -1,0 +1,43 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+body{
+    background-color:#548687;
+    text-align:center;
+}
+.container{
+    width:100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.game{
+ height:40rem;
+ width:40rem;
+ display: flex;
+ flex-wrap: wrap;
+ justify-content: center;
+ align-items: center;
+ gap:20px;
+
+}
+
+.box{
+    height:10rem;
+    width: 10rem;
+    border-radius:1rem;
+    border:none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.1);
+    font-size:20px;
+    color:red;
+
+}
+
+.msg{
+    font-size: 12px;
+    text-align: center;
+}
+

@@ -1,0 +1,27 @@
+[
+  {
+    "city": "Paris",
+    "info": "The city of lights, home to the Eiffel Tower and world-class art and culture.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Tour_Eiffel_Wikimedia_Commons.jpg"
+  },
+  {
+    "city": "Agra",
+    "info": "Famous for the Taj Mahal, one of the Seven Wonders of the World.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Taj-Mahal.jpg"
+  },
+  {
+    "city": "New York",
+    "info": "Known as the Big Apple, home to Times Square and the Statue of Liberty.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Statue_of_Liberty_7.jpg"
+  },
+  {
+    "city": "Beijing",
+    "info": "Capital of China, home to the Great Wall and rich historical sites.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/2019_Great_Wall_of_China.jpg"
+  },
+  {
+    "city": "Rome",
+    "info": "The Eternal City, famous for the Colosseum, Roman history, and Italian culture.",
+    "image": "https://upload.wikimedia.org/wikipedia/commons/d/de/Colosseo_2020.jpg"
+  }
+]

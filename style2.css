@@ -1,0 +1,20 @@
+header{
+    background-color:#00AEEF;
+}
+
+#main-heading{
+    text-align: center;
+    font-family: Josefin Sans;
+    padding-top:15px;
+}
+
+#nav-bar ul {
+    display:flex;
+    justify-content: center;
+    list-style: none;
+}
+
+#nav-bar ul li{
+    padding:15px;
+    margin:5px;
+}

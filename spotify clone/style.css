@@ -1,0 +1,195 @@
+*{
+    margin:0;
+    padding:0;
+    
+}
+
+body{
+    height:100vh;
+    width:100vw;
+}
+
+.all{
+    display:flex;
+    height:90vh;
+}
+
+
+.topbar{
+    display:flex;
+    padding:0.5rem;
+    align-items: center;
+    top:0;
+  position:sticky;
+    background-color: #000000;
+    font-family: poppins;
+}
+
+.topbar a{
+    text-decoration: none;
+    color:#b3b3b3;
+}
+
+.heading i {
+font-size: 24px;
+padding-left:4rem;
+}
+
+.search{
+    margin-left:9rem;
+    padding:0.5rem 3rem 0.5rem 3rem;
+    
+    background-color:#b3b3b36f;
+    border-radius: 1.5rem;
+}
+
+#Search{
+    background-color: #b3b3b36f;
+    border-style: none;
+    color:black;
+}
+
+.nav{
+    display:flex;
+    align-items: center;
+    margin-left: auto;
+}
+ 
+.nav1 a{
+    padding:0.5rem;
+    
+}
+
+.nav1 a:hover{
+color:#ffffff
+}
+
+
+
+.nav2{
+    display: flex;
+    align-items: center;
+    padding-left: 9rem;
+    padding-right: 9rem;
+    }
+
+.nav2 a{
+    padding:0.9rem;
+    font-size: 0.97rem;
+    }
+
+.nav2 a:hover{
+    color:#ffffff
+}
+.search i {
+    color:white;
+    }
+
+.heading i{
+    color:white;
+}
+
+.install i{
+    color:white;
+}
+
+.side-bar{
+    background-color: #000000;
+    width:25%;
+    height:100%;
+    padding-top:0;
+}
+
+.box1 {
+    height:7rem;
+    width:21.5rem;
+    background-color:#b3b3b327 ;
+    color:white;
+    padding:0.7rem;
+    margin-left: 0.5rem;
+    border-radius: 1rem;
+}
+
+.box2 {
+    height:7rem;
+    width:21.5rem;
+    background-color:#b3b3b327 ;
+    color:#ffffff;
+    padding:0.7rem;
+    margin-left: 0.5rem;
+    margin-top:1rem;
+    border-radius: 1rem;
+}
+
+.lib{
+    color:#ffffff;
+    padding-bottom: 4rem;
+    padding-top:1rem;
+    padding-left:1rem;
+}
+
+.box1 button{
+border-radius: 2rem;
+padding:0.7rem;
+margin:1rem 0 0 0;
+font-weight: 700;
+}
+
+.box2 button{
+    border-radius: 2rem;
+    padding:0.7rem;
+    margin:1rem 0 0 0;
+    font-weight: 700;
+}
+
+.box1 p{
+margin:6px;
+}
+
+.box2 p{
+    margin:6px;
+}
+
+.first{
+    display:flex;
+    color:white;
+    font-size:0.75rem;
+    }
+
+.second{
+    display:flex;
+    color:white;
+    font-size:0.75rem;
+}
+
+.first p{
+    padding:0.9rem;
+    margin-top:2rem;
+    color:#b3b3b3d6;
+}
+.second p{
+    padding:0.2rem 0.9rem 0 1rem;
+    color:#b3b3b3d6;
+}
+
+.third p{
+    color:white;
+   font-size: 0.75rem;
+   padding:1rem 0.9rem 0 1rem;
+
+}
+.main{
+    color:white;
+    flex:1;
+    background-color: #000000;
+    padding-top: 1rem;
+}
+
+.img{
+display:flex;
+
+}
+.img img{
+    margin-right: 10px;
+    border-radius: 1rem;
+}

@@ -1,0 +1,37 @@
+.card{
+    height:420px;
+    width:340px;
+    border:2px ;
+    text-align:center;
+   background:linear-gradient(rgb(182, 229, 224),rgb(105, 191, 199),rgb(73, 166, 233));
+   border-radius: 0.5rem;
+   padding:0.5rem;
+   
+}
+
+body{
+    display: flex;
+    height:100vh;
+    justify-content: center;
+    align-items: center;
+}
+
+#city{
+   margin:1rem;
+ padding:10px;
+ border: none;
+}
+
+.btn{
+    background-color: rgba(22, 91, 116,0.5);
+   border:none;
+   padding:8px;
+   border-radius:4px;
+
+}
+
+.weatherinfo{
+    display:none;
+}
+
+

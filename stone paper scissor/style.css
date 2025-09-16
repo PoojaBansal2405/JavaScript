@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    background-color: black;
+    color: white;
+}
+
+.choices{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding:30px;
+    margin:10px;
+}
+
+.choice{
+    margin:10px;
+}
+ 
+img{
+    height: 250px;
+    width: 250px;
+}
+
+h2{
+    text-align: center;
+    padding-top: 20px;
+}
+
+.scorecard {
+    display: flex;
+    justify-content: center;
+   
+}
+
+.score{
+    padding:25px;
+    font-size: 18px;
+}
+
+
+.msg_container{
+    text-align: center;
+}
+
+.msg{
+    background-color: black;
+    display: inline-block;
+    color: white;
+    font-size: 20px;
+    border-radius:1rem;
+    padding:10px;
+    margin:20px;
+}
+
+.choice:hover{
+    box-shadow: 0 0 10px black;
+}
